@@ -1,0 +1,35 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- libflow-ai/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: libflow-ai
+configfile: pyproject.toml
+testpaths: tests
+plugins: langsmith-0.18.0, anyio-4.16.0
+collecting ... collected 24 items
+
+tests/test_agen_simulasi.py::test_list_my_loans_menampilkan_pinjaman_nadia PASSED [  4%]
+tests/test_agen_simulasi.py::test_list_my_loans_menolak_nim_orang_lain PASSED [  8%]
+tests/test_agen_simulasi.py::test_get_room_detail PASSED                 [ 12%]
+tests/test_agen_simulasi.py::test_get_room_detail_ruang_tidak_ada PASSED [ 16%]
+tests/test_agen_simulasi.py::test_latihan_3_2_batas_durasi_ikut_konfigurasi PASSED [ 20%]
+tests/test_agen_simulasi.py::test_latihan_3_1_hitl_disetujui PASSED      [ 25%]
+tests/test_agen_simulasi.py::test_latihan_3_1_hitl_ditolak PASSED        [ 29%]
+tests/test_agen_simulasi.py::test_latihan_3_4_gangguan_dicoba_ulang_lalu_jujur PASSED [ 33%]
+tests/test_agen_simulasi.py::test_latihan_3_4_pinjam_ulang_idempoten PASSED [ 37%]
+tests/test_agen_simulasi.py::test_latihan_3_3_booking_10_hari_lagi_masuk_antrean PASSED [ 41%]
+tests/test_agen_simulasi.py::test_tanggal_tidak_sah_tidak_membuat_agen_gagal PASSED [ 45%]
+tests/test_guardrails.py::test_borrow_guardrail_flags_fine PASSED        [ 50%]
+tests/test_guardrails.py::test_borrow_guardrail_allows_clean_member PASSED [ 54%]
+tests/test_guardrails.py::test_booking_guardrail_flags_over_two_hours PASSED [ 58%]
+tests/test_guardrails.py::test_booking_guardrail_allows_two_hours_clean PASSED [ 62%]
+tests/test_latihan.py::test_booking_terlalu_jauh_butuh_persetujuan PASSED [ 66%]
+tests/test_latihan.py::test_booking_besok_lolos PASSED                   [ 70%]
+tests/test_latihan.py::test_booking_tepat_di_batas_7_hari_lolos PASSED   [ 75%]
+tests/test_library_service.py::test_borrow_book_updates_stock_and_is_idempotent PASSED [ 79%]
+tests/test_library_service.py::test_borrow_book_blocked_for_member_with_fine PASSED [ 83%]
+tests/test_library_service.py::test_room_booking_detects_conflict_and_suggests_alternatives PASSED [ 87%]
+tests/test_library_service.py::test_room_booking_idempotent_and_pdf_created PASSED [ 91%]
+tests/test_library_service.py::test_fault_injection_raises_service_unavailable PASSED [ 95%]
+tests/test_library_service.py::test_thread_memory_persists_in_order PASSED [100%]
+
+============================== 24 passed in 4.01s ==============================

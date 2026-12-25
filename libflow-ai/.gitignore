@@ -1,0 +1,20 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Output
+output/*.pdf
+
+# Pytest
+.pytest_cache/
