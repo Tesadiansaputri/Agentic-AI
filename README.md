@@ -1,7 +1,7 @@
 # Praktikum Agentic AI — LibFlow AI
 
 Pengerjaan Praktikum 1, 2, dan 3 Modul Praktikum Agentic AI (Machine Learning, D4 Teknik Informatika, Universitas Harkat Negeri).
-
+- **Nama**: Tesa Dian Saputri
 - **Kelas:** 5A
 - **Laporan:** [laporan/LAPORAN.md](laporan/LAPORAN.md)
 - **Kode:** [libflow-ai/](libflow-ai/), dikembangkan dari [kucingcoder/Agentic-AI](https://github.com/kucingcoder/Agentic-AI)
